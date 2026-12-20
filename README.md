@@ -22,7 +22,7 @@ It is also a 10 led chaser that uses a 4017 ic to drive the leds. I made it myse
 | 555 timer | NE555P | £0.43 |
 | CD4017 | CD4017BE | £1.05 |
 | 50kΩ potentiometer | 3310C-125-503L | £2.92 |
-
+total about 5 pounds
 ## Total Cost
 
-- total: £5.08
+- total: £14 about
